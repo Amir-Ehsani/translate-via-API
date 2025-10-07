@@ -2,7 +2,7 @@
     --primary-bg-color: #2d2d30;
 }
 
-*{
+body{
     background-color: var(--primary-bg-color);
 }
 
@@ -13,4 +13,17 @@
 #logo img{
     max-width: 350px;
     margin-top: 100px;
+}
+.container{
+    display: flex;
+    justify-content: space-evenly;
+}
+.area{
+    width: 30%;
+}
+.btn-primary{
+    background-color: #0469bc;
+}
+svg{
+    color: aliceblue;
 }
